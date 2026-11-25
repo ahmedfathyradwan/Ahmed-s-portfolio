@@ -1,3 +1,4 @@
+import Reveal from "./Reveal";
 import styles from "./Projects.module.css";
 
 export default function Projects() {
@@ -39,37 +40,41 @@ export default function Projects() {
     return (
         <section id="projects" className="section">
             <div className="container">
-                <h2 className="section-title">Selected Projects</h2>
+                <Reveal>
+                    <h2 className="section-title">Selected Projects</h2>
+                </Reveal>
                 <div className={styles.projectsGrid}>
                     {projects.map((p, i) => (
-                        <div key={i} className={styles.projectCard}>
-                            <div className={styles.projectImage}>
-                                <div className={styles.iframeWrapper}>
-                                    <iframe
-                                        src={p.demo}
-                                        title={p.title}
-                                        className={styles.projectIframe}
-                                        loading="lazy"
-                                        frameBorder="0"
-                                    />
-                                    {/* Fallback/Placeholder while loading or if blocked */}
-                                    <img src={p.img} alt={p.title} className={styles.iframePlaceholder} />
+                        <Reveal key={i} delay={i * 90}>
+                            <div className={styles.projectCard}>
+                                <div className={styles.projectImage}>
+                                    <div className={styles.iframeWrapper}>
+                                        <iframe
+                                            src={p.demo}
+                                            title={p.title}
+                                            className={styles.projectIframe}
+                                            loading="lazy"
+                                            frameBorder="0"
+                                        />
+                                        {/* Fallback/Placeholder while loading or if blocked */}
+                                        <img src={p.img} alt={p.title} className={styles.iframePlaceholder} />
+                                    </div>
+                                </div>
+                                <div className={styles.projectContent}>
+                                    <h3>{p.title}</h3>
+                                    <p>{p.desc}</p>
+                                    <div className={styles.features}>
+                                        {p.features.map((f, idx) => (
+                                            <span key={idx} className={styles.feature}>{f}</span>
+                                        ))}
+                                    </div>
+                                    <div className={styles.projectLinks}>
+                                        <a href={p.github} className={styles.projectLink} target="_blank" rel="noopener noreferrer">GitHub</a>
+                                        <a href={p.demo} className={`${styles.projectLink} ${styles.projectLinkDemo}`} target="_blank" rel="noopener noreferrer">Live Demo</a>
+                                    </div>
                                 </div>
                             </div>
-                            <div className={styles.projectContent}>
-                                <h3>{p.title}</h3>
-                                <p>{p.desc}</p>
-                                <div className={styles.features}>
-                                    {p.features.map((f, idx) => (
-                                        <span key={idx} className={styles.feature}>{f}</span>
-                                    ))}
-                                </div>
-                                <div className={styles.projectLinks}>
-                                    <a href={p.github} className={styles.projectLink} target="_blank" rel="noopener noreferrer">GitHub</a>
-                                    <a href={p.demo} className={`${styles.projectLink} ${styles.projectLinkDemo}`} target="_blank" rel="noopener noreferrer">Live Demo</a>
-                                </div>
-                            </div>
-                        </div>
+                        </Reveal>
                     ))}
                 </div>
             </div>

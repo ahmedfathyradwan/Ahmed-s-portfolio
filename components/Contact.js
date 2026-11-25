@@ -1,12 +1,15 @@
 import { SiGmail, SiWhatsapp, SiTelegram } from "react-icons/si";
+import Reveal from "./Reveal";
 import styles from "./Contact.module.css";
 
 export default function Contact() {
     return (
         <section id="contact" className="section">
             <div className="container">
-                <h2 className="section-title">Get In Touch</h2>
-                <div className={styles.contactContent}>
+                <Reveal>
+                    <h2 className="section-title">Get In Touch</h2>
+                </Reveal>
+                <Reveal delay={120} className={styles.contactContent}>
                     <p className={styles.contactText}>
                         I&apos;m currently available for freelance work and full-time opportunities.
                         If you have a project that needs some coding touch, or just want to chat about tech, feel free to reach out!
@@ -29,7 +32,7 @@ export default function Contact() {
                         </a>
                         {/* <a href="#" className={styles.socialLink}>Twitter</a> */}
                     </div>
-                </div>
+                </Reveal>
             </div>
         </section>
     );

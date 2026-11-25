@@ -6,10 +6,10 @@ export default function Hero() {
             <div className={styles.heroContent}>
                 <h1 className={styles.heroTitle}>
                     Hello, I&apos;m <br />
-                    <span className={styles.highlight}>Ahmed Fathy</span>
+                    <span className={styles.highlight}>Ahmed Radwan</span>
                 </h1>
                 <p className={styles.heroSubtitle}>
-                    Frontend Next.js Developer
+                    Web Developer
                 </p>
             </div>
         </section>

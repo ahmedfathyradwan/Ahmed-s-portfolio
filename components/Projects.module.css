@@ -6,11 +6,12 @@
 }
 
 .projectCard {
+    height: 100%;
     background-color: var(--background);
     border: 1px solid var(--border);
     border-radius: 12px;
     overflow: hidden;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transition: transform 0.45s var(--ease-smooth), box-shadow 0.45s var(--ease-smooth);
 }
 
 [data-theme='dark'] .projectCard {
@@ -29,6 +30,12 @@
     overflow: hidden;
     background-color: var(--border);
     position: relative;
+}
+
+.projectImage img {
+    transition:
+        transform 0.6s var(--ease-smooth),
+        opacity 0.4s ease;
 }
 
 .iframeWrapper {
