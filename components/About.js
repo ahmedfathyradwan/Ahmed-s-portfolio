@@ -21,7 +21,7 @@ export default function About() {
                             I love solving complex problems and turning ideas into reality through clean, production-ready code.
                         </p>
                         <div className={styles.aboutActions}>
-                            <a href="/AhmedFathyResume.pdf" className="btn" download>
+                            <a href="/Ahmed_Fathy_Radwan_Senior_Full_Stack_Developer_CV.pdf" className="btn" download>
                                 <FaDownload />
                                 Download CV
                             </a>
