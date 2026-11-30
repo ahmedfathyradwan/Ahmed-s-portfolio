@@ -11,7 +11,7 @@ export default function Contact() {
                 </Reveal>
                 <Reveal delay={120} className={styles.contactContent}>
                     <p className={styles.contactText}>
-                        I&apos;m currently available for freelance work and full-time opportunities.
+                        I&apos;m currently available.
                         If you have a project that needs some coding touch, or just want to chat about tech, feel free to reach out!
                     </p>
 

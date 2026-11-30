@@ -8,9 +8,9 @@ export default function Hero() {
                     Hello, I&apos;m <br />
                     <span className={styles.highlight}>Ahmed Radwan</span>
                 </h1>
-                <p className={styles.heroSubtitle}>
-                    Web Developer
-                </p>
+                <h4 className={styles.heroSubtitle}>
+                    I'm a Web Developer
+                </h4>
             </div>
         </section>
     );

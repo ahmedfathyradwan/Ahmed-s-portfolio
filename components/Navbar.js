@@ -15,7 +15,7 @@ export default function Navbar() {
         <header className={styles.navbar}>
             <div className={styles.container}>
                 <Link href="/" className={styles.logo}>
-                    Ahmed Fathy
+                    Ahmed Radwan
                 </Link>
 
                 <button

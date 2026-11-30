@@ -9,7 +9,7 @@
 }
 
 .heroTitle {
-    font-size: clamp(3rem, 8vw, 6rem);
+    font-size: clamp(2.5rem, 8vw, 5.5rem);
     margin-bottom: 1.5rem;
     letter-spacing: -0.02em;
     animation: fadeUp 0.8s ease-out forwards;
@@ -27,6 +27,7 @@
 }
 
 .highlight {
+    font-size: clamp(3rem, 8vw, 6rem);
     position: relative;
     display: inline-block;
 }
