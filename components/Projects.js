@@ -40,8 +40,8 @@ const techIcons = {
 export default function Projects() {
   const projects = [
   {
-  title: "FATHI Factory – Manufacturing & Inventory Management System",
-  desc: "A comprehensive manufacturing and inventory management platform designed to streamline tin can production operations, manage customer orders, track warehouse inventory, and monitor manufacturing workflows through a centralized dashboard.",
+  title: "FATHI Factory – Inventory Management System",
+  desc: "A comprehensive manufacturing and inventory management platform designed to streamline tin can production operations, and monitor manufacturing workflows through a centralized dashboard.",
   features: [
     "Advanced Dashboard & Real-Time Order Monitoring",
     "Warehouse & Inventory Tracking",

@@ -1,12 +1,13 @@
 /* Projects Section */
 .projectsGrid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
     gap: 2rem;
+    width: 100%;
+    align-items: start;
 }
 
 .projectCard {
-    height: 100%;
     background-color: var(--background);
     border: 1px solid var(--border);
     border-radius: 12px;
@@ -68,7 +69,7 @@
 .projectCard:hover .projectIframe {
     opacity: 1;
 }
-/* 
+
 .iframePlaceholder {
     width: 100%;
     height: 100%;
@@ -77,8 +78,8 @@
     top: 0;
     left: 0;
     z-index: 2;
-    transition: opacity 0.5s ease;
-} */
+    transition: opacity 0.4s ease;
+}
 
 .projectCard:hover .iframePlaceholder {
     opacity: 0;
