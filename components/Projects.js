@@ -1,5 +1,41 @@
+import {
+  SiNextdotjs,
+  SiTypescript,
+  SiNestjs,
+  SiPostgresql,
+  SiPrisma,
+  SiReactquery,
+  SiTailwindcss,
+  SiReacthookform,
+  SiZod,
+  SiJsonwebtokens,
+  SiJest,
+  SiNodedotjs,
+  SiMongodb,
+  SiCss,
+  SiReact,
+} from "react-icons/si";
+import { FaCode } from "react-icons/fa";
 import Reveal from "./Reveal";
 import styles from "./Projects.module.css";
+
+const techIcons = {
+  "Next.js": SiNextdotjs,
+  "TypeScript": SiTypescript,
+  "NestJS": SiNestjs,
+  "PostgreSQL": SiPostgresql,
+  "Prisma ORM": SiPrisma,
+  "TanStack Query": SiReactquery,
+  "Tailwind CSS": SiTailwindcss,
+  "React Hook Form": SiReacthookform,
+  "Zod": SiZod,
+  "JWT Authentication": SiJsonwebtokens,
+  "Jest & Supertest": SiJest,
+  "Node.js": SiNodedotjs,
+  "Mongo DB": SiMongodb,
+  "Native CSS": SiCss,
+  "React": SiReact,
+};
 
 export default function Projects() {
   const projects = [
@@ -8,23 +44,14 @@ export default function Projects() {
   desc: "A comprehensive manufacturing and inventory management platform designed to streamline tin can production operations, manage customer orders, track warehouse inventory, and monitor manufacturing workflows through a centralized dashboard.",
   features: [
     "Advanced Dashboard & Real-Time Order Monitoring",
-    "Customer & Company Management",
-    "Smart Order Management & Automatic Order Merging",
     "Warehouse & Inventory Tracking",
-    "Stock Movement & Production Monitoring",
-    "Automated Stock Calculation & Shortage Detection",
-    "Production Status Management",
-    "Order Editing, Deletion & Filtering",
     "Overdue Order Alerts & Notifications",
-    "Dark & Light Mode",
-    "Arabic RTL Responsive Interface",
     "JWT Authentication & Role-Based Access Control"
   ],
   technologies: [
-    "Next.js 15",
-    "React 19",
+    "Next.js",
     "TypeScript",
-    "NestJS 11",
+    "NestJS",
     "PostgreSQL",
     "Prisma ORM",
     "TanStack Query",
@@ -46,6 +73,12 @@ img: "https://image.thum.io/get/width/1200/crop/800/https://fathy-factory.vercel
         "Hierarchical Task Management",
         "Employee Performance Tracking",
       ],
+        technologies: [
+    "Next.js",
+    "Node.js",
+    "Mongo DB",
+    "Native CSS",
+  ],
       img: "https://image.thum.io/get/width/1200/crop/800/https://taskmanager-six-peach-17.vercel.app/",
       github: "https://github.com/ahmedfathyradwan/task-manager-frontend-2026",
       demo: "https://taskmanager-six-peach-17.vercel.app/",
@@ -58,6 +91,11 @@ img: "https://image.thum.io/get/width/1200/crop/800/https://fathy-factory.vercel
         "Rating & Review System",
         "Admin Dashboard & User Management",
       ],
+              technologies: [
+    "Next.js",
+    "Node.js",
+    "Mongo DB",
+  ],
       img: "https://placehold.co/600x400/171717/FFF?text=ServiceBridge",
       github: "https://github.com/ahmedfathyradwan/shatabha",
       demo: "https://shatabha.vercel.app/home",
@@ -70,6 +108,10 @@ img: "https://image.thum.io/get/width/1200/crop/800/https://fathy-factory.vercel
         "SEO Optimization",
         "Responsive Property Listings",
       ],
+              technologies: [
+    "Next.js",
+    "Native CSS",
+  ],
       img: "https://image.thum.io/get/width/1200/crop/800/https://alam-elrome.vercel.app/",
       github: "https://github.com/ahmedfathyradwan/alam-elrome",
       demo: "https://alam-elrome.vercel.app/",
@@ -82,6 +124,12 @@ img: "https://image.thum.io/get/width/1200/crop/800/https://fathy-factory.vercel
         "Online Payment Integration",
         "Order Tracking & Management",
       ],
+              technologies: [
+    "React",
+    "Node.js",
+    "Mongo DB",
+    "Native CSS",
+  ],
       img: "https://placehold.co/600x400/171717/FFF?text=Pizza+Menu",
       github: "https://github.com/ahmedfathyradwan/pizza-ecom",
       demo: "https://pizza-ecom-gamma.vercel.app",
@@ -94,6 +142,12 @@ img: "https://image.thum.io/get/width/1200/crop/800/https://fathy-factory.vercel
         "Dynamic Business Analytics Dashboard",
         "Automated Reporting System",
       ],
+              technologies: [
+    "Next.js",
+    "Node.js",
+    "Mongo DB",
+    "Native CSS",
+  ],
       img: "https://placehold.co/600x400/171717/FFF?text=Orders+Manager",
       github: "https://github.com/ahmedfathyradwan/fathytincan",
       demo: "https://fathytincan.vercel.app/",
@@ -136,6 +190,17 @@ img: "https://image.thum.io/get/width/1200/crop/800/https://fathy-factory.vercel
                         {f}
                       </span>
                     ))}
+                  </div>
+                  <div className={styles.technologies}>
+                    {p.technologies.map((tech, idx) => {
+                      const Icon = techIcons[tech] || FaCode;
+                      return (
+                        <span key={idx} className={styles.tech}>
+                          <Icon className={styles.techIcon} />
+                          {tech}
+                        </span>
+                      );
+                    })}
                   </div>
                   <div className={styles.projectLinks}>
                     <a
