@@ -3,6 +3,41 @@ import styles from "./Projects.module.css";
 
 export default function Projects() {
   const projects = [
+  {
+  title: "FATHI Factory – Manufacturing & Inventory Management System",
+  desc: "A comprehensive manufacturing and inventory management platform designed to streamline tin can production operations, manage customer orders, track warehouse inventory, and monitor manufacturing workflows through a centralized dashboard.",
+  features: [
+    "Advanced Dashboard & Real-Time Order Monitoring",
+    "Customer & Company Management",
+    "Smart Order Management & Automatic Order Merging",
+    "Warehouse & Inventory Tracking",
+    "Stock Movement & Production Monitoring",
+    "Automated Stock Calculation & Shortage Detection",
+    "Production Status Management",
+    "Order Editing, Deletion & Filtering",
+    "Overdue Order Alerts & Notifications",
+    "Dark & Light Mode",
+    "Arabic RTL Responsive Interface",
+    "JWT Authentication & Role-Based Access Control"
+  ],
+  technologies: [
+    "Next.js 15",
+    "React 19",
+    "TypeScript",
+    "NestJS 11",
+    "PostgreSQL",
+    "Prisma ORM",
+    "TanStack Query",
+    "Tailwind CSS",
+    "React Hook Form",
+    "Zod",
+    "JWT Authentication",
+    "Jest & Supertest"
+  ],
+img: "https://image.thum.io/get/width/1200/crop/800/https://fathy-factory.vercel.app/",
+  github: "https://github.com/ahmedfathyradwan/FATHI-Factory",
+  demo: "https://fathy-factory.vercel.app/",
+},
     {
       title: "Task Management System",
       desc: "A comprehensive employee task management and performance tracking system featuring role-based access, hierarchical task organization, and automated productivity monitoring.",
